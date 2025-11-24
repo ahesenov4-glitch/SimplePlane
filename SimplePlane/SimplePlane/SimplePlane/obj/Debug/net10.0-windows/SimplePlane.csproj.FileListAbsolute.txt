@@ -1,0 +1,17 @@
+C:\Users\Baku\Desktop\MPL\SimplePlane\SimplePlane\SimplePlane\bin\Debug\net10.0-windows\SimplePlane.exe
+C:\Users\Baku\Desktop\MPL\SimplePlane\SimplePlane\SimplePlane\bin\Debug\net10.0-windows\SimplePlane.deps.json
+C:\Users\Baku\Desktop\MPL\SimplePlane\SimplePlane\SimplePlane\bin\Debug\net10.0-windows\SimplePlane.runtimeconfig.json
+C:\Users\Baku\Desktop\MPL\SimplePlane\SimplePlane\SimplePlane\bin\Debug\net10.0-windows\SimplePlane.dll
+C:\Users\Baku\Desktop\MPL\SimplePlane\SimplePlane\SimplePlane\bin\Debug\net10.0-windows\SimplePlane.pdb
+C:\Users\Baku\Desktop\MPL\SimplePlane\SimplePlane\SimplePlane\obj\Debug\net10.0-windows\SimplePlane.Form1.resources
+C:\Users\Baku\Desktop\MPL\SimplePlane\SimplePlane\SimplePlane\obj\Debug\net10.0-windows\SimplePlane.Properties.Resources.resources
+C:\Users\Baku\Desktop\MPL\SimplePlane\SimplePlane\SimplePlane\obj\Debug\net10.0-windows\SimplePlane.csproj.GenerateResource.cache
+C:\Users\Baku\Desktop\MPL\SimplePlane\SimplePlane\SimplePlane\obj\Debug\net10.0-windows\SimplePlane.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Baku\Desktop\MPL\SimplePlane\SimplePlane\SimplePlane\obj\Debug\net10.0-windows\SimplePlane.AssemblyInfoInputs.cache
+C:\Users\Baku\Desktop\MPL\SimplePlane\SimplePlane\SimplePlane\obj\Debug\net10.0-windows\SimplePlane.AssemblyInfo.cs
+C:\Users\Baku\Desktop\MPL\SimplePlane\SimplePlane\SimplePlane\obj\Debug\net10.0-windows\SimplePlane.csproj.CoreCompileInputs.cache
+C:\Users\Baku\Desktop\MPL\SimplePlane\SimplePlane\SimplePlane\obj\Debug\net10.0-windows\SimplePlane.dll
+C:\Users\Baku\Desktop\MPL\SimplePlane\SimplePlane\SimplePlane\obj\Debug\net10.0-windows\refint\SimplePlane.dll
+C:\Users\Baku\Desktop\MPL\SimplePlane\SimplePlane\SimplePlane\obj\Debug\net10.0-windows\SimplePlane.pdb
+C:\Users\Baku\Desktop\MPL\SimplePlane\SimplePlane\SimplePlane\obj\Debug\net10.0-windows\SimplePlane.genruntimeconfig.cache
+C:\Users\Baku\Desktop\MPL\SimplePlane\SimplePlane\SimplePlane\obj\Debug\net10.0-windows\ref\SimplePlane.dll
